@@ -34,5 +34,18 @@ def main() -> None:
     print(LINE)
 
 
+VERSION = "1.0"
+ENTRY_NAME = "session-expired-one-liner"
+
+
+def print_version() -> None:
+    print(f"{ENTRY_NAME} {VERSION}")
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+
+    if "--version" in sys.argv[1:]:
+        print_version()
+    else:
+        main()
